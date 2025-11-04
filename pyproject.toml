@@ -1,0 +1,32 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "ciencia_datos_py"
+version = "0.0.1"
+description = "Proyectos de ciencia de datos y visualizacion"
+authors = [
+  { name = "raulink" },
+]
+
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    
+]
+requires-python = "~=3.10.0"
+
+
+[tool.ruff]
+line-length = 99
+src = ["ciencia_datos_py"]
+include = ["pyproject.toml", "ciencia_datos_py/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["ciencia_datos_py"]
+force-sort-within-sections = true
+
